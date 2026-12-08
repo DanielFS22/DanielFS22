@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=663399&size=35&center=true&vCenter=true&width=1000&lines=Olá,+meu+nome+é+Daniel+Fernandes.;Seja-bem+vindo+ao+meu+Github🐱‍👤;)](https://git.io/typing-svg)
 
-- 🖥 Ciência da computação 5/8
+- 🖥 Ciência da computação 6/8
 - 🏆 Demoday destaque 2024 - Buildar
 - 🔭 Estou explorando: Soluções corporativas escaláveis, bancos de dados vetoriais e a implementação de Inteligência Artificial para automação de processos.
 - ⚡ Curiosidade: Sobrevivente de merge conflicts e APIs. Movido a café, animes, games e aos meus gatos, Augusto e Nanami! 🐱💻☕
